@@ -8,7 +8,7 @@ I have a strong interest in **AI, Machine Learning, Web Development, Database Sy
 
 ---
 
-## 🚀 Tech Stack
+
 
 ## 🚀 Tech Stack
 
